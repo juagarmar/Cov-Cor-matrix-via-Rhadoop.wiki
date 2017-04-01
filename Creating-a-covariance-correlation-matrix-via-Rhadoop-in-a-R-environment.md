@@ -24,8 +24,24 @@ RHadoop is a collection of five R packages that allow users to manage and analyz
 
 [ravro](https://github.com/RevolutionAnalytics/RHadoop/wiki/user%3Eravro%3EHome)
 
+In order to perform cov/corr matrices we need to use the packages: rhdfs y rmr2.
+
+**rhdfs**:  This package provides basic connectivity to the Hadoop Distributed File System. R programmers can browse, read, write, and modify files stored in HDFS from within R. Install this package only **on the node that will run the R client**.
+
+**rmr2**: A package that allows R developer to perform statistical analysis in R via Hadoop MapReduce functionality on a Hadoop cluster. Install this package **on every node** in the cluster.
+
+## Performing with Rhadoop via mapreduce in R
+
+Set up environment:
+
+`Sys.setenv(HADOOP_CMD='/usr/bin/hadoop') 
+ Sys.setenv(HADOOP_HOME='/usr/lib/hadoop-0.20-mapreduce') 
+ Sys.setenv(HADOOP_STREAMING='/usr/lib/hadoop-0.20-mapreduce/contrib/streaming/hadoop-streaming-2.6.0-mr1-cdh5.7.1.jar') 
+ library(rJava) 
+ library(rmr2) 
+ library(rhdfs) 
+ hdfs.init()`
 
 
-##
 
 
