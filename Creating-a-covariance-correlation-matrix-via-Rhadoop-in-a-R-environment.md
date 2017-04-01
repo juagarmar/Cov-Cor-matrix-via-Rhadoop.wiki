@@ -94,6 +94,9 @@ Calculate crossprod(X) / (N-1)
 `, map=mapper1,`  
 `reduce=reducer,`  
 `combine=T )))[[1]]`  
+
+Transform to correlation matrix
+
 `cov.x<-Cov.X.n1/(nrow-1)`  
 `cov.x`
 
