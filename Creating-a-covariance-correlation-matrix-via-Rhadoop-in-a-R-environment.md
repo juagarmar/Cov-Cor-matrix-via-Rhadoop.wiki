@@ -26,6 +26,16 @@ In order to perform cov/corr matrices we need to use the packages:
 
 ## Performing with Rhadoop via mapreduce in R
 
+### Small data example:
+
+`N <- nrow(X)`  
+`mu <- colSums(X) / N`  
+`X <- sweep(X, STATS=mu , MARGIN =2)`  
+`Cov.X <- crossprod(X) / (N-1)`  
+`print(Cov.X)`
+
+### Big data example:
+
 Set up environment:
 
 `Sys.setenv(HADOOP_CMD='/usr/bin/hadoop')Sys.setenv(HADOOP_HOME='/usr/lib/hadoop-0.20-mapreduce')`  
