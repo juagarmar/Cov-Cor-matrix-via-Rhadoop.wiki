@@ -48,4 +48,32 @@ Define the arguments 'x' & 'y':
 ` Xr<-Xr[,-1]`  
 ` keyval(1,list(t(Xr)%*%Xr))}`
 
+Reduce function sums a list of matrices
+
+`reducer=function(.,A){`  
+`keyval(1,list(Reduce('+',A)))}`
+
+2nd map-reduce to calculate t(X)*y
+
+`mapper2=function(.,Xr){`  
+ `yr<-Xr[,1]`  
+ `Xr<-Xr[,-1]`  
+ `keyval(1,list(t(Xr)%*%yr))}`  
+
+Calculate t(X)*X
+
+`XtX<-values(`
+   `from.dfs(`  
+   `mapreduce(`  
+   `input=X1,`  
+    `map=mapper,`  
+    `reduce=reducer,`
+    `combine=T)))[[1]]`
+
+Calculate t(X)*Y
+
+
+
+
+
 
