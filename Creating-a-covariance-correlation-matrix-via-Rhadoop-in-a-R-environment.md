@@ -4,8 +4,7 @@
 
 In probability theory and statistics, the mathematical concepts of covariance and correlation are very similar. Both describe the degree to which two random variables or sets of random variables tend to deviate from their expected values in similar ways. Covariance matrices and correlation matrices are used frequently in multivariate statistics.
 
-Links:
-
+Links:  
 [Covariance and correlation matrices. Bristol University](http://www.bristol.ac.uk/cmm/learning/videos/correlation.html)  
 [Correlation, Variance and Covariance (Matrices). R-manual](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/cor.html)
 
