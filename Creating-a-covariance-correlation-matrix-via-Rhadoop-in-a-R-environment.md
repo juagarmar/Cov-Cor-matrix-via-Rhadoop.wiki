@@ -24,7 +24,7 @@ RHadoop is a collection of five R packages that allow users to manage and analyz
 
 [ravro](https://github.com/RevolutionAnalytics/RHadoop/wiki/user%3Eravro%3EHome)
 
-In order to perform cov/corr matrices we need to use the packages: rhdfs y rmr2.
+In order to perform cov/corr matrices we need to use the packages:
 
 **rhdfs**:  This package provides basic connectivity to the Hadoop Distributed File System. R programmers can browse, read, write, and modify files stored in HDFS from within R. Install this package only **on the node that will run the R client**.
 
