@@ -111,18 +111,6 @@ Transform to correlation matrix
 `cov.x`
 
 
-R```
-nrow<-values(
-  from.dfs(
-    mapreduce(
-      input= table,
-      map=mapper3,
-      reduce=reducer,
-      combine=T)))[[1]]
-N <- nrow
-```
-
-
 
 
 
