@@ -62,16 +62,28 @@ Reduce function sums a list of matrices
 
 Calculate t(X)*X
 
-`XtX<-values(`
-   `from.dfs(`  
-   `mapreduce(`  
-   `input=X1,`  
-    `map=mapper,`  
-    `reduce=reducer,`
-    `combine=T)))[[1]]`
+`XtX<-values(`  
+`from.dfs(`  
+`mapreduce(`  
+`input=X1,`  
+`map=mapper,`  
+`reduce=reducer,`
+`combine=T)))[[1]]`
 
 Calculate t(X)*Y
 
+`Xty<-values(`  
+`from.dfs(`  
+`mapreduce(`  
+`input=X1,`  
+`map=mapper2,`  
+`reduce=reducer,`
+`combine=T)))[[1]]`
+
+Solution
+
+`beta<-solve(XtX, Xty)`  
+`beta`
 
 
 
