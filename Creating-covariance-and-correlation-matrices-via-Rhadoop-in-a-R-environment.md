@@ -109,7 +109,7 @@ Transform to correlation matrix
 
 `cov.x<-Cov.X.n1/(nrow-1)`  
 `cov.x`
-
+---
 
 
 
