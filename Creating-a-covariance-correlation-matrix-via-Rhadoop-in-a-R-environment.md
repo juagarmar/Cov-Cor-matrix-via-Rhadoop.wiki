@@ -35,6 +35,12 @@ Set up environment:
 `library(rhdfs)`  
 `hdfs.init()`
 
+Define the arguments 'x' & 'y':
+
+`table<-read.csv('http://archive.ics.uci.edu/ml/machine-learning-databases/00265/CASP.csv', sep=",")`
+`table<-as.numeric(unlist(table))`
+`table<-matrix(table, ncol=10)`
+`X1<-to.dfs(table)`
 
 
 
