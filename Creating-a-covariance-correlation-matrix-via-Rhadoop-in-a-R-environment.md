@@ -42,5 +42,10 @@ Define the arguments 'x' & 'y':
 `table<-matrix(table, ncol=10)`  
 `X1<-to.dfs(table)`
 
+1st map-reduce to calculate t(X)*X
+
+`mapper=function(.,Xr){`  
+` Xr<-Xr[,-1]`  
+` keyval(1,list(t(Xr)%*%Xr))}`
 
 
